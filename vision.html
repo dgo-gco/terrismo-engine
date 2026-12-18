@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Terrismo — Vision Lab</title>
+
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+
+  <body>
+    <aside class="sidebar">
+      <header>
+        <h1>TERRISMO</h1>
+        <small>Vision Lab / v0.2</small>
+      </header>
+
+      <h2>Referencia</h2>
+
+      <div class="tools">
+        <label class="file-button">
+          Importar fotografía
+          <input id="reference" type="file" accept="image/*" hidden />
+        </label>
+
+        <button id="analyze-ai">Analizar con SegFormer</button>
+
+        <button id="analyze-depth">Analizar profundidad</button>
+      </div>
+
+      <h2>Visualización</h2>
+
+      <select id="mode">
+        <option value="original">Fotografía original</option>
+
+        <option value="palette">Análisis cromático</option>
+
+        <option value="edges">Análisis de contornos</option>
+
+        <option value="terrismo">Terrismo básico</option>
+
+        <option value="segmentation">Segmentación heurística</option>
+
+        <option value="semantic">Semantic Terrismo</option>
+
+        <option value="ai-segmentation">Segmentación IA</option>
+
+        <option value="depth">Profundidad</option>
+
+        <option value="ai-terrismo" selected>AI Terrismo</option>
+
+        <option value="painterly">Painterly Terrismo</option>
+      </select>
+
+      <h2>Interpretación pictórica</h2>
+
+      <div class="parameter">
+        <label for="emotion"> Intención emocional </label>
+
+        <select id="emotion">
+          <option value="neutral">Neutral</option>
+          <option value="nostalgia">Nostalgia</option>
+          <option value="fortaleza">Fortaleza</option>
+          <option value="serenidad">Serenidad</option>
+          <option value="esperanza">Esperanza</option>
+          <option value="melancolia">Melancolía</option>
+        </select>
+      </div>
+
+      <div id="parameters"></div>
+
+      <h2>Exportación</h2>
+
+      <div class="tools">
+        <button id="regenerate">Nueva interpretación</button>
+
+        <button id="export">Exportar PNG</button>
+      </div>
+
+      <h2>Navegación</h2>
+
+      <a href="/">Volver a Terrismo Studio</a>
+    </aside>
+
+    <main>
+      <div class="toolbar">Terrismo / Reality Interpreter</div>
+
+      <div id="canvas-container"></div>
+
+      <footer>Geometría · Pigmento · Luz · Materia</footer>
+    </main>
+
+    <script type="module" src="/src/vision-main.js"></script>
+  </body>
+</html>

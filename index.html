@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Terrismo Studio</title>
+  </head>
+
+  <body>
+    <aside class="sidebar">
+      <header>
+        <h1>TERRISMO</h1>
+        <small>Studio / v0.1</small>
+      </header>
+
+      <h2>Trazos</h2>
+
+      <div class="tools">
+        <button data-tool="sierra" class="active">T01 Sierra</button>
+
+        <button data-tool="sedimentario">T02 Sedimentario</button>
+
+        <button data-tool="espinoso">T03 Espinoso</button>
+
+        <button data-tool="erosionado">T04 Erosionado</button>
+
+        <button data-tool="viento">T05 Viento</button>
+
+        <button data-tool="acero">T06 Acero</button>
+      </div>
+
+      <h2>Superficies</h2>
+
+      <div class="tools">
+        <button data-tool="mass">Masa angular</button>
+        <button data-tool="fracture">Fractura</button>
+      </div>
+
+      <h2>Pigmentos</h2>
+
+      <div class="palette" id="palette"></div>
+
+      <h2>Propiedades</h2>
+
+      <div id="parameters"></div>
+
+      <h2>Composición</h2>
+
+      <div class="tools">
+        <button id="commit">Confirmar trazo</button>
+        <button id="undo">Deshacer</button>
+        <button id="clear">Limpiar</button>
+      </div>
+
+      <h2>Proyecto</h2>
+
+      <div class="tools">
+        <button id="export">Exportar PNG</button>
+        <button id="save">Guardar JSON</button>
+
+        <label class="file-button">
+          Abrir JSON
+          <input id="load" type="file" accept=".json" hidden />
+        </label>
+      </div>
+    </aside>
+
+    <main>
+      <div class="toolbar">
+        <span>Laboratorio pictórico</span>
+        <span id="status"></span>
+      </div>
+
+      <div id="canvas-container"></div>
+
+      <footer>
+        Clic: añadir vértice · Enter: confirmar · Esc: cancelar · Backspace:
+        deshacer
+      </footer>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
